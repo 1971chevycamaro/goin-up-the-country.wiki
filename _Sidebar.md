@@ -1,1 +1,1 @@
-this is a test; I learn by example
+What the heck is a sidebar
